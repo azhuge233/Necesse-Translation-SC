@@ -1633,6 +1633,8 @@ vampiresgift=吸血鬼的馈赠
 leatherdashers=皮飞靴
 zephyrcharm=微风护石
 pheasantfeather=野鸡羽毛
+zephyrfan=微风扇
+thornwindfan=棘风扇
 zephyrboots=微风靴
 windboots=疾风靴
 hoverboots=悬浮靴
@@ -1734,7 +1736,9 @@ wardencarapace=典狱长甲壳
 dragoneyes=龙眼
 corruptionincarnate=腐化化身
 spiritboard=占卜板
-guardianbracelet=守护者手镯增强
+guardianbracelet=守护者手镯
+sanctuarybracelet=庇护手镯
+aegisfan=神盾扇
 secondwindcharm=回气护符
 summonersbestiary=召唤师图鉴
 spiritgreaves=灵纹胫甲
@@ -2400,9 +2404,10 @@ frostset=近战攻击会对目标造成\n减速以及持续5秒的15点伤害
 glacialhelmetset=近战攻击将会射出冰柱
 glacialcircletset=召唤攻击将会对目标减速
 dryadset=脱离战斗时，获得最多3层树皮术效果，每层给予10点护甲，被击中时失去1层效果
+dryadhatset=所有由符文施加的增益和减益持续时间翻倍
 myceliumhoodset=点击 [input=setability] 将你固定在地上，增加100%远程攻击速度
 myceliumscarfset=每次击中目标 +0.5%\n移动速度，最多100点
-agedchampionset1=提升近战暴击率，生命全满时获得韧性回复
+agedchampionset1=提升近战暴击率，生命全满时获得韧性恢复
 agedchampionset2=精准格挡将大幅提升耐力恢复速度
 widowset=攻击中毒目标会对其\n造成持续5秒的25点伤害\n对减速免疫
 ancestorset=点击 [input=setability] 召唤先祖英灵，持续15秒
@@ -2566,6 +2571,7 @@ essenceofdeathtip1=生命精华会转化为死亡精华
 essenceofdeathtip2=用死亡精华创造的符文全部获得替代效果
 spiritboardtip=攻击获得1个额外的树灵幽魂
 guardianbracelettip=完美格挡后，短时间内大幅提升伤害和移动速度
+sanctuarybracelettip=完美格挡后，还会在相同时长内大幅提升生命恢复速度
 secondwindcharmtip1=获得1层额外的冲刺叠加
 secondwindcharmtip2=冲刺冷却期间受到攻击会立即重置冲刺
 summonersbestiarytip=每拥有一种不同种类的召唤物，召唤伤害提升5%
@@ -2663,7 +2669,7 @@ sapphirestaffdeathessencetip1=[input=mouse1] 弹射物会在附近敌人之间�
 sapphirestaffdeathessencetip2=[input=mouse2] 消耗 <value> 死亡精华，在地面施放致命的蓝宝石符文
 sapphirestaffdeathessencetip3=站在致命蓝宝石符文内的敌人会受到 <hitnumber> 伤害，并在 <duration> 秒内额外受到 <debuffnumber> 伤害
 amethyststafftip1=[input=mouse1] 发射 <value> 道快速光束，命中时生成生命精华
-amethyststafftip2=[input=mouse2] 消耗 <value> 点生命精华，在地面上施放一个紫宝石符文
+amethyststafftip2=[input=mouse2] 消耗 <value> 点生命精华，在地面上施放一个紫水晶符文
 amethyststafftip3=玩家和定居者站在激活的紫水晶符文内时会获得移动速度爆发
 amethyststaffdeathessencetip1=[input=mouse1] 射出 <value> 道快速光束，命中时产生死亡精华
 amethyststaffdeathessencetip2=[input=mouse2] 消耗 <value> 死亡精华，在地面施放致命的紫水晶符文
@@ -2679,7 +2685,7 @@ emeraldstafftip2=[input=mouse2] 消耗 <value> 点生命精华，在地面上施
 emeraldstafftip3=玩家和定居者站在激活的翡翠符文内时会获得暴击几率增益
 emeraldstaffdeathessencetip1=[input=mouse1] 释放毒气，命中时产生死亡精华
 emeraldstaffdeathessencetip2=[input=mouse2] 消耗 <value> 死亡精华，在地面施放致命的翡翠符文
-emeraldstaffdeathessencetip3=站在翡翠符文内的敌人会在 <duration> 秒内受到 <fulldamage> 伤害
+emeraldstaffdeathessencetip3=站在致命翡翠符文内的敌人每秒会受到 <damage> 点伤害
 topazstaffdeathessencetip1=[input=mouse1] 弹射物会从墙上弹开，命中时有几率产生死亡精华
 topazstafftip1=[input=mouse1] 投射物可从墙上反弹，命中时有几率生成生命精华 
 topazstafftip2=[input=mouse2] 消耗 <value> 点生命精华，在地面上施放一个托帕石符文
@@ -2721,6 +2727,7 @@ iciclestafftip=射出快速冰锥
 boxingglovetip=伤害不高，击退很强
 sprinttip=装备并按住 [input=trinketability] 来奔跑
 zephyrcharmtip=增加50%耐力上限
+pheasantfeathertip=增加50%耐力恢复
 zephyrbootstip=奔跑速度更快，时间更长
 windbootstip=冲刺并奔跑
 ghostbootstip=更安全、更远地冲刺并奔跑
@@ -2822,7 +2829,7 @@ dryadgreathammertip=在第二段蓄力时造成最高伤害
 dryadbowtip=攻击时会发射小型追踪树叶，优先攻击受树灵幽魂影响的敌人
 dryadbarragetip=蓄力时间越长，发射的投射物数量越多
 dryadbranchtip1=引导以每 <seconds> 秒召唤 <count> 个树灵宝宝，最多 <max> 个
-dryadbranchtip2=停止施法时，所有树灵幼体消失
+dryadbranchtip2=停止施法时，所有树灵宝宝消失
 barkbladetip1=按住 [input=mouse1] 发动快速攻击：在使用完全蓄力的副攻击后，攻击将发射投射物
 barkbladetip2=按住 [input=mouse2] 为副攻击蓄力
 barkbladetip3=半蓄力发射投射物，全蓄力强化主攻击
@@ -3114,7 +3121,7 @@ altardusttip=用于在堕落祭坛\n升级副本天赋树
 alchemyshardtip=用于在堕落炼金工作台上升级药水
 upgradeshardtip=用于在升级工作站上升级装备
 ascendedshardtip=一种神秘碎片，仅能从最具挑战性的副本中获取
-ascendedtablettip1=这块石板散发着惊人的力量，周围的空间都为之扭曲
+ascendedtablettip1=这块门牌散发着惊人的力量，周围的空间都为之扭曲
 ascendedtablettip2=你尚不知其为何物，但能感受到尽头必有丰厚回报
 tieressence=等级 <tier> 精华
 mapfragmenttip=收集两张来制作地图
@@ -3491,6 +3498,7 @@ maxmana=<mod>% 魔法上限
 maxmanaflat=<mod> 魔法上限
 lifeessencegain=<mod>% 生命精华获取
 lifeessenceduration=<mod>% 生命精华持续时间
+glyphduration=<mod>% 符文持续时间
 basehealthregen=<mod>% 非战斗状态生命恢复
 basehealthregenflat=<mod> 非战斗状态生命恢复
 combathealthregen=<mod>% 生命恢复
@@ -3550,7 +3558,7 @@ dashcooldown=<mod>% 冲刺冷却
 dashcooldownflat=<mod>s 冲刺冷却
 staminacap=<mod>% 耐力上限
 staminausage=<mod>% 耐力消耗
-staminaregen=<mod>% 耐力回复
+staminaregen=<mod>% 耐力恢复
 potionduration=<mod>% 药水持续时间
 
 traveldistance=<mod> 旅行距离
@@ -4365,7 +4373,7 @@ deathessence=死亡精华
 quicktinker=高效改装
 sapphireglyph=蓝宝石符文
 rubyglyph=红宝石符文
-amethystglyph=紫宝石符文
+amethystglyph=紫水晶符文
 emeraldglyph=翡翠符文
 topazglyph=托帕石符文
 summonedwillothewisp=鬼火已召唤
